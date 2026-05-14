@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>隐私政策 — KiraLoan</title>
+<style>
+  :root { --bg:#0E1322; --fg:#e8e9ec; --muted:#9aa0ac; --accent:#D4AF37; --card:#161c2e; }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",Roboto,sans-serif;background:var(--bg);color:var(--fg);line-height:1.75}
+  .wrap{max-width:780px;margin:0 auto;padding:48px 24px 96px}
+  header{border-bottom:1px solid #2a3047;padding-bottom:24px;margin-bottom:32px}
+  h1{margin:0 0 8px;font-size:28px;color:var(--accent)}
+  h2{margin-top:36px;font-size:20px;color:var(--accent)}
+  h3{margin-top:24px;font-size:16px;color:var(--fg)}
+  .meta{color:var(--muted);font-size:14px}
+  a{color:var(--accent)}
+  ul{padding-left:20px}
+  li{margin-bottom:6px}
+  code{background:var(--card);padding:2px 6px;border-radius:4px;font-size:13px}
+  .lang{font-size:13px;color:var(--muted);margin-top:4px}
+  .lang a{margin-right:10px}
+  .box{background:var(--card);border-left:3px solid var(--accent);padding:14px 18px;margin:18px 0;border-radius:4px}
+  footer{margin-top:48px;padding-top:24px;border-top:1px solid #2a3047;color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>隐私政策</h1>
+  <div class="meta">KiraLoan — 马来西亚贷款计算器</div>
+  <div class="meta">生效日期：2026 年 5 月 14 日 · 最后更新：2026 年 5 月 14 日</div>
+  <div class="lang">
+    <a href="privacy-policy.html">English</a>
+    <a href="privacy-policy.ms.html">Bahasa Melayu</a>
+    <a href="privacy-policy.zh.html">中文</a>
+    <a href="privacy-policy.ta.html">தமிழ்</a>
+  </div>
+</header>
+
+<p>本《隐私政策》说明 Bringstwoyou（"我们"、"开发者"）在您使用 KiraLoan 移动应用程序（"KiraLoan"、"本应用"，在 Google Play 上发布为 "Malaysia Loan Calculator"）时如何收集、使用和共享信息。</p>
+
+<p>安装或使用本应用即表示您同意本《隐私政策》。如果您不同意，请勿使用本应用。</p>
+
+<h2>1. 我们是谁</h2>
+<p>KiraLoan 由位于马来西亚的独立开发者 Bringstwoyou 使用 Flutter 独立开发。如有疑问，请联系 <a href="mailto:bringstwoyou@gmail.com">bringstwoyou@gmail.com</a>。</p>
+
+<h2>2. 我们收集的信息</h2>
+
+<h3>2.1 您直接提供的信息</h3>
+<p>当您通过应用内的 <em>Issues</em>（反馈）页面提交错误报告、功能请求或反馈时，我们会收集：</p>
+<ul>
+  <li>您输入的显示名称（如留空则为 "Anonymous"）</li>
+  <li>您输入的联系邮箱</li>
+  <li>您提交的标题、类别和描述</li>
+</ul>
+<p>此信息存储在 Google Cloud Firestore 中，以便我们阅读您的反馈并在必要时与您联系。</p>
+
+<h3>2.2 仅存储在您设备上的信息</h3>
+<p>以下数据通过 Android <code>SharedPreferences</code> 仅在本地保存，<strong>绝不会传输给我们</strong>：</p>
+<ul>
+  <li>您的用户名和联系邮箱（用于预填反馈表单）</li>
+  <li>您保存的贷款计算和摊销记录</li>
+  <li>主题偏好（浅色 / 深色）</li>
+  <li>语言偏好（English、Bahasa Melayu、中文、தமிழ்）</li>
+</ul>
+<p>这些数据保留在您的设备上。卸载应用会永久删除它们。</p>
+
+<h3>2.3 自动收集的信息</h3>
+<p>为支持匿名 Firestore 会话，应用会调用 Firebase Authentication 的匿名登录，生成一个随机的、应用范围的用户标识符（UID）。该标识符<strong>不识别您本人</strong>，也不与任何 Google 账户关联。</p>
+<p>当应用显示广告时，Google AdMob 可能根据其政策收集 Google Advertising ID、粗略设备信息和类似标识符。</p>
+
+<h3>2.4 我们<em>不</em>收集的信息</h3>
+<ul>
+  <li>我们不收集您的姓名、电话号码、身份证号码、地址或任何政府签发的标识符。</li>
+  <li>我们不收集您的实际贷款详情、银行账户或信用卡信息。所有计算都在您的设备上进行。</li>
+  <li>我们不访问您的联系人、照片、位置、麦克风或摄像头。</li>
+  <li>本应用唯一请求的权限是 <code>INTERNET</code>。</li>
+</ul>
+
+<h2>3. 我们如何使用信息</h2>
+<ul>
+  <li><strong>反馈数据：</strong>用于整理错误报告、开发新功能和回复您。</li>
+  <li><strong>匿名 Firebase UID：</strong>满足 Firestore 安全规则，使提交得到身份验证。</li>
+  <li><strong>AdMob 数据：</strong>用于在应用内展示广告。我们仅从 Google 接收汇总报告，不接收您的个人广告档案。</li>
+</ul>
+<p>我们不出售您的个人信息。我们不将您的数据用于画像或自动化决策。</p>
+
+<h2>4. 第三方服务</h2>
+<p>本应用依赖以下第三方服务，每个服务都有自己的隐私政策：</p>
+<ul>
+  <li><strong>Firebase（Google LLC）</strong> — 身份验证和 Firestore。请参阅 <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">firebase.google.com/support/privacy</a> 和 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>。</li>
+  <li><strong>Google AdMob（Google LLC）</strong> — 广告。请参阅 <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">support.google.com/admob/answer/6128543</a>。</li>
+  <li><strong>银行利率端点</strong> — 应用从我们运营的 Cloud Function 获取马来西亚公开银行参考利率。此请求不传输任何用户数据。</li>
+</ul>
+
+<h2>5. 数据保留</h2>
+<p>通过应用提交的反馈无限期保存在 Firestore 中，以便我们跟踪长期产品反馈。您可以通过邮件请求删除您的提交（见 §10）。本地存储的偏好和计算在您清除或卸载应用之前一直保留在您的设备上。</p>
+
+<h2>6. 儿童隐私</h2>
+<p>本应用面向 13 岁及以上的用户。我们不会有意收集 13 岁以下儿童的信息。如果您认为有 13 岁以下儿童通过本应用提交了个人信息，请联系我们，我们将予以删除。</p>
+
+<h2>7. 国际数据传输</h2>
+<p>Firebase 和 AdMob 由 Google LLC 运营，可能在位于马来西亚境外（包括美国和其他司法管辖区）的服务器上处理数据。使用本应用即表示您同意此类传输。</p>
+
+<h2>8. 安全</h2>
+<p>我们依赖 Google 基础设施保护存储在 Firebase 中的数据。本应用与 Firebase / 我们的 Cloud Function 之间的通信使用 HTTPS。然而，互联网上的任何传输方式都不能保证 100% 安全。请勿在反馈表单中输入敏感的个人或财务信息。</p>
+
+<h2>9. 您的权利</h2>
+<p>根据您所在的司法管辖区（包括马来西亚《2010 年个人资料保护法》），您可能有权：</p>
+<ul>
+  <li>请求访问我们持有的您的个人数据</li>
+  <li>请求更正或删除该数据</li>
+  <li>撤回对将来处理的同意</li>
+  <li>向马来西亚个人资料保护局（JPDP）投诉</li>
+</ul>
+<p>如需行使上述任何权利，请发送邮件至 <a href="mailto:bringstwoyou@gmail.com">bringstwoyou@gmail.com</a>。</p>
+
+<h2>10. 本政策的变更</h2>
+<p>我们可能不时更新本《隐私政策》。届时我们将修订上方的"最后更新"日期。在变更发布后继续使用本应用即视为接受更新后的政策。</p>
+
+<h2>11. 联系</h2>
+<div class="box">
+  <strong>Bringstwoyou</strong><br>
+  邮箱：<a href="mailto:bringstwoyou@gmail.com">bringstwoyou@gmail.com</a><br>
+  国家：马来西亚
+</div>
+
+<footer>© 2026 Bringstwoyou. KiraLoan 与马来西亚国家银行或任何金融机构无关。</footer>
+</div>
+</body>
+</html>

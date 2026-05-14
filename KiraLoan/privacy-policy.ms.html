@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dasar Privasi — KiraLoan</title>
+<style>
+  :root { --bg:#0E1322; --fg:#e8e9ec; --muted:#9aa0ac; --accent:#D4AF37; --card:#161c2e; }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--fg);line-height:1.65}
+  .wrap{max-width:780px;margin:0 auto;padding:48px 24px 96px}
+  header{border-bottom:1px solid #2a3047;padding-bottom:24px;margin-bottom:32px}
+  h1{margin:0 0 8px;font-size:28px;color:var(--accent)}
+  h2{margin-top:36px;font-size:20px;color:var(--accent)}
+  h3{margin-top:24px;font-size:16px;color:var(--fg)}
+  .meta{color:var(--muted);font-size:14px}
+  a{color:var(--accent)}
+  ul{padding-left:20px}
+  li{margin-bottom:6px}
+  code{background:var(--card);padding:2px 6px;border-radius:4px;font-size:13px}
+  .lang{font-size:13px;color:var(--muted);margin-top:4px}
+  .lang a{margin-right:10px}
+  .box{background:var(--card);border-left:3px solid var(--accent);padding:14px 18px;margin:18px 0;border-radius:4px}
+  footer{margin-top:48px;padding-top:24px;border-top:1px solid #2a3047;color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>Dasar Privasi</h1>
+  <div class="meta">KiraLoan — Malaysia Loan Calculator</div>
+  <div class="meta">Tarikh berkuat kuasa: 14 Mei 2026 · Kemas kini terakhir: 14 Mei 2026</div>
+  <div class="lang">
+    <a href="privacy-policy.html">English</a>
+    <a href="privacy-policy.ms.html">Bahasa Melayu</a>
+    <a href="privacy-policy.zh.html">中文</a>
+    <a href="privacy-policy.ta.html">தமிழ்</a>
+  </div>
+</header>
+
+<p>Dasar Privasi ini menerangkan bagaimana Bringstwoyou ("kami", "Pembangun") mengumpul, menggunakan, dan berkongsi maklumat apabila anda menggunakan aplikasi mudah alih KiraLoan ("KiraLoan", "Aplikasi"), diterbitkan di Google Play sebagai "Malaysia Loan Calculator".</p>
+
+<p>Dengan memasang atau menggunakan Aplikasi, anda bersetuju dengan Dasar Privasi ini. Jika anda tidak bersetuju, sila jangan gunakan Aplikasi.</p>
+
+<h2>1. Siapa kami</h2>
+<p>KiraLoan ialah aplikasi Flutter yang dibangunkan secara bebas oleh Bringstwoyou, seorang pembangun individu yang berpangkalan di Malaysia. Anda boleh hubungi kami di <a href="mailto:bringstwoyou@gmail.com">bringstwoyou@gmail.com</a>.</p>
+
+<h2>2. Maklumat yang kami kumpul</h2>
+
+<h3>2.1 Maklumat yang anda berikan secara langsung</h3>
+<p>Apabila anda hantar laporan pepijat, permintaan ciri, atau maklum balas melalui skrin <em>Issues</em> dalam aplikasi, kami kumpul:</p>
+<ul>
+  <li>Nama paparan yang anda masukkan (atau "Anonymous" jika dibiarkan kosong)</li>
+  <li>Emel hubungan yang anda masukkan</li>
+  <li>Tajuk, kategori, dan keterangan kandungan anda</li>
+</ul>
+<p>Maklumat ini disimpan dalam Google Cloud Firestore supaya kami boleh membaca maklum balas anda dan menghubungi anda jika perlu.</p>
+
+<h3>2.2 Maklumat yang disimpan hanya pada peranti anda</h3>
+<p>Data berikut disimpan secara setempat pada peranti anda menggunakan <code>SharedPreferences</code> Android dan <strong>tidak pernah dihantar kepada kami</strong>:</p>
+<ul>
+  <li>Nama pengguna dan emel hubungan anda (untuk pra-isi borang Issues)</li>
+  <li>Pengiraan pinjaman dan jadual amortisasi yang anda simpan</li>
+  <li>Pilihan tema (terang / gelap)</li>
+  <li>Pilihan bahasa (English, Bahasa Melayu, 中文, தமிழ்)</li>
+</ul>
+<p>Data ini kekal pada peranti anda. Membuang pasang Aplikasi akan memadamkannya secara kekal.</p>
+
+<h3>2.3 Maklumat yang dikumpul secara automatik</h3>
+<p>Untuk menyokong sesi Firestore tanpa nama, Aplikasi memanggil log masuk tanpa nama Firebase Authentication. Ini menjana pengecam pengguna (UID) rawak yang khusus untuk aplikasi dan <strong>tidak mengenal pasti anda secara peribadi</strong> serta tidak dipautkan kepada mana-mana akaun Google.</p>
+<p>Jika Aplikasi memaparkan iklan, Google AdMob mungkin mengumpul Google Advertising ID, maklumat peranti am, dan pengecam serupa seperti yang dinyatakan dalam dasar Google.</p>
+
+<h3>2.4 Maklumat yang kami <em>tidak</em> kumpul</h3>
+<ul>
+  <li>Kami tidak mengumpul nama, nombor telefon, nombor IC, alamat, atau apa-apa pengecam yang dikeluarkan kerajaan.</li>
+  <li>Kami tidak mengumpul butiran pinjaman sebenar, akaun bank, atau maklumat kad kredit. Semua pengiraan dilakukan pada peranti anda.</li>
+  <li>Kami tidak mengakses kenalan, foto, lokasi, mikrofon, atau kamera anda.</li>
+  <li>Satu-satunya kebenaran yang diminta oleh Aplikasi ialah <code>INTERNET</code>.</li>
+</ul>
+
+<h2>3. Bagaimana kami menggunakan maklumat</h2>
+<ul>
+  <li><strong>Data Issues:</strong> untuk menyusun laporan pepijat, membina ciri baharu, dan membalas anda.</li>
+  <li><strong>UID Firebase tanpa nama:</strong> untuk memenuhi peraturan keselamatan Firestore supaya penyerahan adalah sah.</li>
+  <li><strong>Data AdMob:</strong> untuk memaparkan iklan dalam Aplikasi. Kami hanya menerima laporan agregat daripada Google, bukan profil pengiklanan individu anda.</li>
+</ul>
+<p>Kami tidak menjual maklumat peribadi anda. Kami tidak menggunakan data anda untuk pemprofilan atau membuat keputusan automatik.</p>
+
+<h2>4. Perkhidmatan pihak ketiga</h2>
+<p>Aplikasi bergantung kepada perkhidmatan pihak ketiga berikut. Setiap satu mempunyai dasar privasi sendiri:</p>
+<ul>
+  <li><strong>Firebase (Google LLC)</strong> — Authentication dan Firestore. Lihat <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">firebase.google.com/support/privacy</a> dan <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>.</li>
+  <li><strong>Google AdMob (Google LLC)</strong> — Pengiklanan. Lihat <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">support.google.com/admob/answer/6128543</a>.</li>
+  <li><strong>Cloud Function kadar bank</strong> — Aplikasi mengambil kadar rujukan bank Malaysia awam daripada Cloud Function yang kami kendalikan. Tiada data pengguna dihantar dengan permintaan ini.</li>
+</ul>
+
+<h2>5. Penyimpanan data</h2>
+<p>Penyerahan Issues melalui Aplikasi disimpan dalam Firestore tanpa had masa supaya kami boleh menjejak maklum balas produk dari masa ke masa. Anda boleh meminta pemadaman penyerahan anda dengan menghantar emel kepada kami (lihat §10). Keutamaan dan pengiraan yang disimpan secara setempat kekal pada peranti anda sehingga anda memadamkannya atau membuang pasang Aplikasi.</p>
+
+<h2>6. Privasi kanak-kanak</h2>
+<p>Aplikasi ini ditujukan kepada pengguna berumur 13 tahun ke atas. Kami tidak dengan sengaja mengumpul maklumat daripada kanak-kanak di bawah umur 13 tahun. Jika anda percaya kanak-kanak di bawah 13 tahun telah menyerahkan maklumat peribadi melalui Aplikasi, sila hubungi kami dan kami akan memadamkannya.</p>
+
+<h2>7. Pemindahan data antarabangsa</h2>
+<p>Firebase dan AdMob dikendalikan oleh Google LLC dan mungkin memproses data di pelayan yang terletak di luar Malaysia, termasuk di Amerika Syarikat dan bidang kuasa lain. Dengan menggunakan Aplikasi, anda bersetuju dengan pemindahan tersebut.</p>
+
+<h2>8. Keselamatan</h2>
+<p>Kami bergantung pada infrastruktur Google untuk melindungi data yang disimpan dalam Firebase. Komunikasi antara Aplikasi dan Firebase / Cloud Function kami menggunakan HTTPS. Walau bagaimanapun, tiada kaedah penghantaran di Internet adalah 100% selamat. Sila jangan masukkan maklumat peribadi atau kewangan yang sensitif dalam borang Issues.</p>
+
+<h2>9. Hak anda</h2>
+<p>Bergantung kepada bidang kuasa anda (termasuk di bawah Akta Perlindungan Data Peribadi Malaysia 2010), anda mungkin mempunyai hak untuk:</p>
+<ul>
+  <li>Memohon akses kepada data peribadi yang kami simpan tentang anda</li>
+  <li>Memohon pembetulan atau pemadaman data tersebut</li>
+  <li>Menarik balik persetujuan untuk pemprosesan akan datang</li>
+  <li>Membuat aduan kepada Jabatan Perlindungan Data Peribadi (JPDP) Malaysia</li>
+</ul>
+<p>Untuk menggunakan mana-mana hak ini, hantar emel kepada kami di <a href="mailto:bringstwoyou@gmail.com">bringstwoyou@gmail.com</a>.</p>
+
+<h2>10. Perubahan kepada Dasar ini</h2>
+<p>Kami mungkin mengemas kini Dasar Privasi ini dari semasa ke semasa. Apabila kami berbuat demikian, tarikh "Kemas kini terakhir" di atas akan disemak semula. Penggunaan berterusan Aplikasi selepas perubahan disiarkan merupakan penerimaan Dasar yang dikemas kini.</p>
+
+<h2>11. Hubungi kami</h2>
+<div class="box">
+  <strong>Bringstwoyou</strong><br>
+  Emel: <a href="mailto:bringstwoyou@gmail.com">bringstwoyou@gmail.com</a><br>
+  Negara: Malaysia
+</div>
+
+<footer>© 2026 Bringstwoyou. KiraLoan tidak bergabung dengan Bank Negara Malaysia atau mana-mana institusi kewangan.</footer>
+</div>
+</body>
+</html>
